@@ -1,6 +1,8 @@
 STIG-Compliant Security Controls & Logging
 To align with DoD STIGs and RMF requirements, we’ll embed controls across networking, compute, and logging layers.
 🔐 Security Enhancements
+
+
 Network Layer:
 • 	Use  to enforce deny-by-default rules
 • 	Explicitly block unused ports (e.g., SMB, RDP, ICMP) across VPCs
@@ -15,6 +17,8 @@ Encryption:
 
 
 Logging & Monitoring:
+
+
 resource "aws_cloudtrail" "main" {
   name                          = "global-trail"
   s3_bucket_name                = aws_s3_bucket.trail_logs.id
